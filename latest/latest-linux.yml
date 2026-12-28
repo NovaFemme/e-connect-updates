@@ -1,12 +1,12 @@
-version: 1.12.0
+version: 1.12.1
 files:
   - url: E-Connect-linux.AppImage
-    sha512: vJWz/QON1xyXROAI0WvgoVQa/rn95AD3Z7q+hb828IsX+hNI6OQ0EpKFrkqSSvOfTIWRX9EvEf0ahOqGVmFwiA==
-    size: 117360496
-    blockMapSize: 122228
-  - url: E-Connect-1.12.0-linux.deb
-    sha512: 55JrQfvBBo/fScqsKWdLV9IqXU+X/Mqh9m0S67o81Pzf76azcPqWccZocz0TamiJxjwz5DL//Kob4gza7t8o7A==
-    size: 100955608
+    sha512: zw6vgwLrdeF3VIY9sHgEMm5fGzfJSEzulMGN27s1IOWdMpzs0FVSOCg7sWAJoRywx74iu4j8t3BHubgRplbFkg==
+    size: 117360467
+    blockMapSize: 122199
+  - url: E-Connect-1.12.1-linux.deb
+    sha512: IM8UX1yODAWO9t0oGA+RXEvyQy8A4XxNB4DXZmnSl9LgRLWG5oqR4iGv1lGsAIw3EdWin048NVrxV83ocVZL7w==
+    size: 100955980
 path: E-Connect-linux.AppImage
-sha512: vJWz/QON1xyXROAI0WvgoVQa/rn95AD3Z7q+hb828IsX+hNI6OQ0EpKFrkqSSvOfTIWRX9EvEf0ahOqGVmFwiA==
-releaseDate: '2026-12-28T19:41:46.660Z'
+sha512: zw6vgwLrdeF3VIY9sHgEMm5fGzfJSEzulMGN27s1IOWdMpzs0FVSOCg7sWAJoRywx74iu4j8t3BHubgRplbFkg==
+releaseDate: '2026-12-28T20:12:38.346Z'
