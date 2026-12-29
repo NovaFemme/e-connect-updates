@@ -1,12 +1,12 @@
-version: 1.15.0
+version: 1.15.1
 files:
   - url: E-Connect-linux.AppImage
-    sha512: B/ium9We/DHZvKvhnHwc+VlxnwgB3DXoN+vxuylNKO2L9zVdko2cJB8VLOQ2n68AhcKNhmTl1SjgiZg+2o4W7Q==
-    size: 117380987
-    blockMapSize: 122239
-  - url: E-Connect-1.15.0-linux.deb
-    sha512: Cur2voaAUoyoC9K1lp8U+ZenIAq8AKAXp0yIIo8qSMyBwXfRpuRyOC9l5I/ITtt0/GwZN7mvs8zOr9Yvbtfffg==
-    size: 100974428
+    sha512: XK69RzkV9Alm39hqKnWDCf9Jr6AbrVCpW8JASWio0Ks3hE9rGGEG64AheP2Z1fdkq5gOycRxT5VH7cRcAtcQkQ==
+    size: 117380950
+    blockMapSize: 122202
+  - url: E-Connect-1.15.1-linux.deb
+    sha512: nO1OJ8jC/6gePXxInUHqdyR1HkqRHpZ0EUg1fI7q2CyovZXdgsuvl9aBIf2FAOT03spjTlHQnFcs1r393lCwYw==
+    size: 100975560
 path: E-Connect-linux.AppImage
-sha512: B/ium9We/DHZvKvhnHwc+VlxnwgB3DXoN+vxuylNKO2L9zVdko2cJB8VLOQ2n68AhcKNhmTl1SjgiZg+2o4W7Q==
-releaseDate: '2026-12-29T03:49:47.061Z'
+sha512: XK69RzkV9Alm39hqKnWDCf9Jr6AbrVCpW8JASWio0Ks3hE9rGGEG64AheP2Z1fdkq5gOycRxT5VH7cRcAtcQkQ==
+releaseDate: '2026-12-29T08:29:39.198Z'
