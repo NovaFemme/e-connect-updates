@@ -57,6 +57,10 @@ Connect an oscilloscope, a logic analyser, a voltmeter or an ammeter. Here an os
 
 <img src="images/oscilloscope.png" width="850" alt="An oscilloscope shows the square wave of the source and the curve of the capacitor voltage.">
 
+You can also plot how a circuit treats every frequency. This is a low-pass filter, with its gain and phase below it.
+
+<img src="images/frequency-response.png" width="850" alt="An active low-pass filter with its frequency response: gain and phase from 10 Hz to 100 kHz.">
+
 ### See the maths behind it
 
 Place a Math display and choose a component. It shows the formulae, fills in the live values and gives the result.
