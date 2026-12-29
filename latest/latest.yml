@@ -1,8 +1,8 @@
-version: 1.15.2
+version: 1.16.0
 files:
-  - url: E-Connect-Setup-1.15.2.exe
-    sha512: sXtvndMpSXUehxiv6KxaGNlc7l9ZUqNTzMgUyLS5hN9sCxpylqmNfVGMy4U0qM8u0H44T3MIlKxIdt6Lubfp8w==
-    size: 114456659
-path: E-Connect-Setup-1.15.2.exe
-sha512: sXtvndMpSXUehxiv6KxaGNlc7l9ZUqNTzMgUyLS5hN9sCxpylqmNfVGMy4U0qM8u0H44T3MIlKxIdt6Lubfp8w==
-releaseDate: '2026-12-29T09:16:24.025Z'
+  - url: E-Connect-Setup-1.16.0.exe
+    sha512: hSPtOfjg/trxXOzE27VWBbIFfHMfPRZm6XRuFsDLJak9lSo9fH5dmB9Xloqde85IhPOQLxxWOqWyrh9WTsHy/Q==
+    size: 114458986
+path: E-Connect-Setup-1.16.0.exe
+sha512: hSPtOfjg/trxXOzE27VWBbIFfHMfPRZm6XRuFsDLJak9lSo9fH5dmB9Xloqde85IhPOQLxxWOqWyrh9WTsHy/Q==
+releaseDate: '2026-12-29T11:14:12.362Z'
