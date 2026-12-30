@@ -1,3 +1,0 @@
-latest/*.exe filter=lfs diff=lfs merge=lfs -text
-latest/*.AppImage filter=lfs diff=lfs merge=lfs -text
-latest/*.deb filter=lfs diff=lfs merge=lfs -text
