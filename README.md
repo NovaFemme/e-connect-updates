@@ -27,8 +27,9 @@ It is made for beginners, students, teachers, hobbyists and engineers. You need 
 - **Logic and electronics on one canvas.** A logic gate can switch a transistor, which can switch a relay and a lamp.
 - **More than 170 components**, from a resistor to a small processor.
 - **45 ready-made examples** to open, run and take apart.
-- **55 lesson chapters** with live circuits, tests and medals.
-- **Your first GPU kernel.** Write a small program, run it on a simulated GPU and watch every clock.
+- **65 lesson chapters** with live circuits, tests and medals.
+- **Your first GPU kernel.** Write a small program, run it on a simulated GPU and watch every clock. Then go on to image filters and 3D triangles.
+- **A narrated tour.** Two minutes, with a voice and captions, from your first click to 3D triangles.
 - **Your own chips.** Turn a circuit into a chip, test it and use it again in other projects.
 - **Your work stays on your computer**, as ordinary files in a folder that you choose.
 
@@ -80,9 +81,9 @@ Mark a run sheet as a QC test, and the chip shows in the component list whether 
 
 ### Write your first GPU kernel
 
-A kernel is a small program that a graphics chip runs many times at once. The Kernel development cycle is on the empty canvas and takes you there in four stages: run a ready example, change its code, find bugs step by step, and add a second worker.
+A kernel is a small program that a graphics chip runs many times at once. The Kernel development cycle is on the empty canvas and takes you there in four stages: run a ready example, change its code, find bugs step by step, and add a second worker. Below them are two more tracks, each with five chapters that open a wired circuit.
 
-<img src="images/kernel-cycle.png" width="850" alt="The empty canvas with the Kernel development cycle: Instant Run, Code & Tune, Step & Debug, and Architect & Scale.">
+<img src="images/kernel-cycle.png" width="850" alt="The empty canvas with the button for the guided tour, the four stages of the Kernel development cycle, and the chapters about 2D filters and 3D triangles.">
 
 Go through a kernel one clock at a time. The line that runs next lights up, the registers are shown above the code, and the wires on the canvas follow along. A guide beside the code explains each exercise, gives hints and checks your answer.
 
@@ -92,9 +93,21 @@ Then let two workers share one memory. The bar shows where the time goes, and a 
 
 <img src="images/kernel-two-workers.png" width="850" alt="Two workers finish four jobs in 20 clocks. The bar shows compute, memory, waiting and dispatch, and one job is amber.">
 
-Five E-Learn chapters explain the ideas behind it, from job numbers to saving clocks.
+**2D filters and parallel algorithms** goes on to pictures: a grid with rows and columns, edge detection, a blur, a sum that is shared between workers, and a memory plan in which nobody waits.
 
-<img src="images/kernel-lessons.png" width="850" alt="An E-Learn chapter of the GPU kernels course.">
+**3D triangles** shows how a 3D game gets onto your screen: which pixels lie inside a triangle, how they get smooth colours, and how near things hide far ones.
+
+<img src="images/kernel-triangle.png" width="850" alt="A kernel has drawn a shaded triangle on a grid of 4 by 4 pixels, and the guide says that it is right.">
+
+Fifteen E-Learn chapters explain the ideas behind it all, from job numbers to the Z-buffer.
+
+<img src="images/kernel-lessons.png" width="850" alt="An E-Learn chapter about 3D triangles, with a button that opens its wired circuit.">
+
+### Let the tour show you around
+
+Press **Watch the guided tour** on the empty canvas. It explains the ideas in seven short scenes, with a voice and captions. You can pause it, go back or turn the sound off.
+
+<img src="images/narrated-tour.png" width="850" alt="A scene of the narrated tour about 2D grids and filters, with captions below it.">
 
 ### Look up, explore and learn
 
@@ -137,7 +150,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 
 **Write kernels**
 - A code editor with an instruction set that you can read beside it and change
-- Six guided exercises that check your code on the circuit
+- 16 guided exercises in three tracks that check your code on the circuit
 - Full speed, slow motion or one clock at a time, with the registers of every worker
 - A bar that shows compute, memory, waiting and dispatch, and comparison with a pinned run
 - Hints in plain English that name the line
