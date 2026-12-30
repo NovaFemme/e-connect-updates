@@ -29,6 +29,7 @@ It is made for beginners, students, teachers, hobbyists and engineers. You need 
 - **45 ready-made examples** to open, run and take apart.
 - **65 lesson chapters** with live circuits, tests and medals.
 - **Your first GPU kernel.** Write a small program, run it on a simulated GPU and watch every clock. Then go on to image filters and 3D triangles.
+- **240 challenges.** Small puzzles in electronics, logic and kernels, from Beginner to Jedi Master, with badges and trophies.
 - **A narrated tour.** Two minutes, with a voice and captions, from your first click to 3D triangles.
 - **Your own chips.** Turn a circuit into a chip, test it and use it again in other projects.
 - **Your work stays on your computer**, as ordinary files in a folder that you choose.
@@ -105,6 +106,14 @@ Fifteen E-Learn chapters explain the ideas behind it all, from job numbers to th
 
 <img src="images/kernel-lessons.png" width="850" alt="An E-Learn chapter about 3D triangles, with a button that opens its wired circuit.">
 
+### Keep your mind busy with challenges
+
+Not in the mood to plan a project? Pick a level, from Beginner to Jedi Master, and choose electronics, logic or kernels. Each of the 240 challenges gives you a task, a test that is already set up, and a hint if you ask for one. Some you build from nothing, others you finish or repair.
+
+When your design passes, you see how it compares with the reference design. Complete all 20 of a type for a badge, and all three types of a level for its trophy.
+
+<img src="images/challenges.png" width="850" alt="A completed challenge: a door that opens only when two keys are turned, built from two NAND gates. All four rows of the test pass, and the design is in line with the reference.">
+
 ### Let the tour show you around
 
 Press **Watch the guided tour** on the empty canvas. It explains the ideas in seven short scenes, with a voice and captions. You can pause it, go back or turn the sound off.
@@ -164,6 +173,12 @@ Choose one of five themes, each for day and night, or make your own with your co
 - Tolerance runs, which show whether a circuit still works when its parts are not exact
 - QC tests with a passed, failed or not done mark on each of your chips
 - Checks that point out problems in a design
+
+**Take on challenges**
+- 240 tasks in four levels, each with its own test and a hint
+- Your parts, speed and NAND gates beside those of the reference design, where they apply
+- Badges and trophies in the top bar, which you can turn off
+- Replay any challenge to improve your design
 
 **Keep and reuse**
 - Your own chips in My Components, sorted in categories
