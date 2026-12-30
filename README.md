@@ -26,8 +26,9 @@ It is made for beginners, students, teachers, hobbyists and engineers. You need 
 
 - **Logic and electronics on one canvas.** A logic gate can switch a transistor, which can switch a relay and a lamp.
 - **More than 170 components**, from a resistor to a small processor.
-- **44 ready-made examples** to open, run and take apart.
-- **50 lesson chapters** with live circuits, tests and medals.
+- **45 ready-made examples** to open, run and take apart.
+- **55 lesson chapters** with live circuits, tests and medals.
+- **Your first GPU kernel.** Write a small program, run it on a simulated GPU and watch every clock.
 - **Your own chips.** Turn a circuit into a chip, test it and use it again in other projects.
 - **Your work stays on your computer**, as ordinary files in a folder that you choose.
 
@@ -77,11 +78,29 @@ Mark a run sheet as a QC test, and the chip shows in the component list whether 
 
 <img src="images/part-info.png" width="850" alt="Part info of a half adder: QC test passed, five NAND gates, slowest response three ticks.">
 
+### Write your first GPU kernel
+
+A kernel is a small program that a graphics chip runs many times at once. The Kernel development cycle is on the empty canvas and takes you there in four stages: run a ready example, change its code, find bugs step by step, and add a second worker.
+
+<img src="images/kernel-cycle.png" width="850" alt="The empty canvas with the Kernel development cycle: Instant Run, Code & Tune, Step & Debug, and Architect & Scale.">
+
+Go through a kernel one clock at a time. The line that runs next lights up, the registers are shown above the code, and the wires on the canvas follow along. A guide beside the code explains each exercise, gives hints and checks your answer.
+
+<img src="images/kernel-step.png" width="850" alt="A kernel stopped at clock 6. The current line is lit, and the registers of the worker are shown above the code.">
+
+Then let two workers share one memory. The bar shows where the time goes, and a job that had to wait for the memory turns amber. Pin a run to see how many clocks your next version saves.
+
+<img src="images/kernel-two-workers.png" width="850" alt="Two workers finish four jobs in 20 clocks. The bar shows compute, memory, waiting and dispatch, and one job is amber.">
+
+Five E-Learn chapters explain the ideas behind it, from job numbers to saving clocks.
+
+<img src="images/kernel-lessons.png" width="850" alt="An E-Learn chapter of the GPU kernels course.">
+
 ### Look up, explore and learn
 
 | | |
 | --- | --- |
-| **E-Learn** has courses in logic, electronics and the app itself, from beginner to advanced. | <img src="images/e-learn.png" width="560" alt="An E-Learn chapter about adding two bits."> |
+| **E-Learn** has courses in logic, electronics, GPU kernels and the app itself, from beginner to advanced. | <img src="images/e-learn.png" width="560" alt="An E-Learn chapter about adding two bits."> |
 | **E-Dex** explains every component: what it does, how to use it and common part numbers. | <img src="images/e-dex.png" width="560" alt="The E-Dex page of the NPN transistor."> |
 | **E-Peek** is the quick reference, with formulae, tables, graphs, colour codes and pinouts. | <img src="images/e-peek.png" width="560" alt="The E-Peek page with the resistor colour code."> |
 
@@ -115,6 +134,14 @@ Choose one of five themes, each for day and night, or make your own with your co
 - Frequency response with Bode plots
 - Sound from buzzers and loudspeakers
 - Math display with live formulae
+
+**Write kernels**
+- A code editor with an instruction set that you can read beside it and change
+- Six guided exercises that check your code on the circuit
+- Full speed, slow motion or one clock at a time, with the registers of every worker
+- A bar that shows compute, memory, waiting and dispatch, and comparison with a pinned run
+- Hints in plain English that name the line
+- A standard GPU circuit, added and wired with one button
 
 **Test**
 - Run sheets with steps, instructions, expected values and reports
