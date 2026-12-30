@@ -37,13 +37,15 @@ It is made for beginners, students, teachers, hobbyists and engineers. You need 
 
 | Your computer | Download | How to start |
 | --- | --- | --- |
-| **Windows** (64-bit) | Open the [`latest` folder](latest), click the file that ends in `.exe`, then click the download button | Open the file and follow the steps |
-| **Linux**, any distribution (64-bit) | [E-Connect-linux.AppImage](https://github.com/NovaFemme/e-connect-updates/raw/main/latest/E-Connect-linux.AppImage) | Allow the file to run as a program in its properties, then open it |
-| **Debian and Ubuntu** (64-bit) | Open the [`latest` folder](latest), click the file that ends in `.deb`, then click the download button | Open the file with your software installer |
+| **Windows** (64-bit) | Open the [newest release](https://github.com/NovaFemme/e-connect-updates/releases/latest) and click the file that ends in `.exe` | Open the file and follow the steps |
+| **Linux**, any distribution (64-bit) | [E-Connect-linux.AppImage](https://github.com/NovaFemme/e-connect-updates/releases/latest/download/E-Connect-linux.AppImage) | Allow the file to run as a program in its properties, then open it |
+| **Debian and Ubuntu** (64-bit) | Open the [newest release](https://github.com/NovaFemme/e-connect-updates/releases/latest) and click the file that ends in `.deb` | Open the file with your software installer |
 
 Each download is about 100 MB. The installers are not digitally signed, so Windows may show a warning before it opens the file.
 
 **Updates:** E-Connect looks here for a newer version when it starts, and asks before it downloads or installs anything. This works from version 1.11.0. If you have an older version, download the newest one once.
+
+**Your email and the user count:** E-Connect asks for an email address when it starts. The address stays on your computer and is not sent to anyone. To see how many people use E-Connect, and which version, the app downloads a tiny file from the [`usage` release](https://github.com/NovaFemme/e-connect-updates/releases/tag/usage) once after it is installed, once for each new version and once a month, and GitHub counts those downloads. No name, email or ID is sent. You can turn this off when E-Connect asks, or later in Settings.
 
 ## What you can do
 
@@ -175,7 +177,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 
 ## Your first five minutes
 
-1. Install E-Connect and open it. A short tour shows you around.
+1. Install E-Connect and open it. It asks for your email address, and then a short tour shows you around.
 2. Click the project name at the top left, choose **Open or examples…**, and pick an example such as **Traffic light**.
 3. Watch it run. Click switches and move sliders to see what changes.
 4. Start a new project and double-click the canvas to add your first component.
@@ -187,4 +189,4 @@ Press **F1** for E-Peek, **F2** for E-Dex and **F3** for E-Learn at any time.
 
 E-Connect is for learning, trying out ideas and planning. Its models are simplified: temperature is fixed, and only fuses can blow. Check a real circuit before you build it, especially one that uses mains voltage. The board view does not export Gerber files for a board factory.
 
-This repository holds the newest installers and this page. The app reads the `latest` folder to find updates.
+The installers are in [Releases](https://github.com/NovaFemme/e-connect-updates/releases). The app reads the `latest` folder to find updates.
