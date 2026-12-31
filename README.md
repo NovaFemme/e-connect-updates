@@ -154,6 +154,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 **Run and measure**
 - Real time, slow motion or one step at a time
 - Sliders beside components to change values while the circuit runs
+- Values you change by dragging the number, with a list for the unit
 - Oscilloscope, logic analyser and meters
 - Frequency response with Bode plots
 - Sound from buzzers and loudspeakers
