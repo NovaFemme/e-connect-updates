@@ -159,6 +159,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 - Frequency response with Bode plots
 - Sound from buzzers and loudspeakers
 - Math display with live formulae
+- A calculator that stays open while you build, for values with k, M and µ, resistors in parallel, and binary and hex
 
 **Write kernels**
 - A code editor with an instruction set that you can read beside it and change
@@ -180,6 +181,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 - Your parts, speed and NAND gates beside those of the reference design, where they apply
 - Badges and trophies in the top bar, which you can turn off
 - Replay any challenge to improve your design
+- Follow a hint to the page in E-Peek that explains it
 
 **Keep and reuse**
 - Your own chips in My Components, sorted in categories
@@ -199,7 +201,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 4. Start a new project and double-click the canvas to add your first component.
 5. Drag from one terminal to another to connect two parts, then press **Run**.
 
-Press **F1** for E-Peek, **F2** for E-Dex and **F3** for E-Learn at any time.
+Press **F1** for E-Peek, **F2** for E-Dex, **F3** for E-Learn and **F4** for the calculator at any time.
 
 ## Good to know
 
