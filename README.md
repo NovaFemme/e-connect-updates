@@ -30,6 +30,7 @@ It is made for beginners, students, teachers, hobbyists and engineers. You need 
 - **65 lesson chapters** with live circuits, tests and medals.
 - **Your first GPU kernel.** Write a small program, run it on a simulated GPU and watch every clock. Then go on to image filters and 3D triangles.
 - **240 challenges.** Small puzzles in electronics, logic and kernels, from Beginner to Jedi Master, with badges and trophies.
+- **Certificates and diplomas** in your name for what you complete, to save as a PDF.
 - **A narrated tour.** Two minutes, with a voice and captions, from your first click to 3D triangles.
 - **Your own chips.** Turn a circuit into a chip, test it and use it again in other projects.
 - **Your work stays on your computer**, as ordinary files in a folder that you choose.
@@ -46,7 +47,7 @@ Each download is about 100 MB. The installers are not digitally signed, so Windo
 
 **Updates:** E-Connect looks here for a newer version when it starts, and asks before it downloads or installs anything. This works from version 1.11.0. If you have an older version, download the newest one once.
 
-**Your email and the user count:** E-Connect asks for an email address when it starts. The address stays on your computer and is not sent to anyone. To see how many people use E-Connect, and which version, the app downloads a tiny file from the [`usage` release](https://github.com/NovaFemme/e-connect-updates/releases/tag/usage) once after it is installed, once for each new version and once a month, and GitHub counts those downloads. No name, email or ID is sent. You can turn this off when E-Connect asks, or later in Settings.
+**Your name, your email and the user count:** E-Connect asks for your name, for your certificates, and an email address when it starts. Both stay on your computer and are not sent to anyone. To see how many people use E-Connect, and which version, the app downloads a tiny file from the [`usage` release](https://github.com/NovaFemme/e-connect-updates/releases/tag/usage) once after it is installed, once for each new version and once a month, and GitHub counts those downloads. No name, email or ID is sent. You can turn this off when E-Connect asks, or later in Settings.
 
 ## What you can do
 
@@ -181,6 +182,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 - Your parts, speed and NAND gates beside those of the reference design, where they apply
 - Badges and trophies in the top bar, which you can turn off
 - Replay any challenge to improve your design
+- Get a certificate for all 20 challenges of a type and level
 - Follow a hint to the page in E-Peek that explains it
 
 **Keep and reuse**
@@ -195,7 +197,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 
 ## Your first five minutes
 
-1. Install E-Connect and open it. It asks for your email address, and then a short tour shows you around.
+1. Install E-Connect and open it. It asks for your name and email address, and then a short tour shows you around.
 2. Click the project name at the top left, choose **Open or examples…**, and pick an example such as **Traffic light**.
 3. Watch it run. Click switches and move sliders to see what changes.
 4. Start a new project and double-click the canvas to add your first component.
