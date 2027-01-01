@@ -1,12 +1,12 @@
-version: 1.27.0
+version: 1.28.0
 files:
-  - url: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.27.0/E-Connect-linux.AppImage
-    sha512: KBA0d74E8OILuAs8LrPjqMeMuXiXheea9h/BZyCg9vdXE+A9yaBLzkqC2mXhSy4oCHAYCHZmq84AtBHesLkN9g==
-    size: 118151886
-    blockMapSize: 123090
-  - url: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.27.0/E-Connect-1.27.0-linux.deb
-    sha512: GSdmRssLzMKTkm3PnR2aQVQDliPJtPqeARSHeBNzvB3yQh7TZnw6aN4OivbVYBF0Yahv1xZfmwci6auFX5Nbcw==
-    size: 101777176
-path: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.27.0/E-Connect-linux.AppImage
-sha512: KBA0d74E8OILuAs8LrPjqMeMuXiXheea9h/BZyCg9vdXE+A9yaBLzkqC2mXhSy4oCHAYCHZmq84AtBHesLkN9g==
-releaseDate: '2027-01-01T19:36:19.757Z'
+  - url: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.28.0/E-Connect-linux.AppImage
+    sha512: riHBzI6IjXqpvL4NIIbO/h0/5em7xsUsGiRgFqvqlyzF9lpj4O0+E0jsjj6sndMGmlg+Ui/n21V8rdETcjVgCw==
+    size: 118828693
+    blockMapSize: 124057
+  - url: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.28.0/E-Connect-1.28.0-linux.deb
+    sha512: P+mg0tEaYAygk0eLZXE892992chyyYL/zGdWZs32fFouckz8fgkREXvyTEcCxSV4ePsKF7sM4TZOqT4GNtajXw==
+    size: 102501120
+path: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.28.0/E-Connect-linux.AppImage
+sha512: riHBzI6IjXqpvL4NIIbO/h0/5em7xsUsGiRgFqvqlyzF9lpj4O0+E0jsjj6sndMGmlg+Ui/n21V8rdETcjVgCw==
+releaseDate: '2027-01-01T21:35:18.009Z'

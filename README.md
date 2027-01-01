@@ -31,7 +31,7 @@ It is made for beginners, students, teachers, hobbyists and engineers. You need 
 - **Your first GPU kernel.** Write a small program, run it on a simulated GPU and watch every clock. Then go on to image filters and 3D triangles.
 - **240 challenges.** Small puzzles in electronics, logic and kernels, from Beginner to Jedi Master, with badges and trophies.
 - **Certificates and diplomas** in your name for what you complete, to save as a PDF.
-- **A narrated tour.** Two minutes, with a voice and captions, from your first click to 3D triangles.
+- **Two voice guided tours.** About two minutes each, with captions: one from your first click to 3D triangles, and one about registers, memory and every kernel instruction.
 - **Your own chips.** Turn a circuit into a chip, test it and use it again in other projects.
 - **Your work stays on your computer**, as ordinary files in a folder that you choose.
 
@@ -115,9 +115,9 @@ When your design passes, you see how it compares with the reference design. Comp
 
 <img src="images/challenges.png" width="850" alt="A completed challenge: a door that opens only when two keys are turned, built from two NAND gates. All four rows of the test pass, and the design is in line with the reference.">
 
-### Let the tour show you around
+### Let a tour show you around
 
-Press **Watch the guided tour** on the empty canvas. It explains the ideas in seven short scenes, with a voice and captions. You can pause it, go back or turn the sound off.
+Pick one of the two **Voice guided tours** on the empty canvas. Each explains its ideas in seven short scenes, with a voice and captions. You can pause it, go back or turn the sound off. The tour about registers and memory ends with a small kernel that you run one instruction at a time.
 
 <img src="images/narrated-tour.png" width="850" alt="A scene of the narrated tour about 2D grids and filters, with captions below it.">
 
@@ -184,7 +184,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 - Badges and trophies in the top bar, which you can turn off
 - Replay any challenge to improve your design
 - Get a certificate for all 20 challenges of a type and level
-- Follow a hint to the page in E-Peek that explains it
+- Follow a hint to the page in E-Peek that explains it, or to the voice guided tour for kernels
 
 **Keep and reuse**
 - Your own chips in My Components, sorted in categories
