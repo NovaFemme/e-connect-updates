@@ -1,8 +1,8 @@
-version: 1.26.0
+version: 1.27.0
 files:
-  - url: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.26.0/E-Connect-Setup-1.26.0.exe
-    sha512: 1JvoWrv7CTt+NYIwqlCz5UQbAEjjgRa7f8USc7G+zEOJs0EmT7maMrl2bbvlcBP0bkNR4ksgwP3/il8fbIu3gw==
-    size: 115196995
-path: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.26.0/E-Connect-Setup-1.26.0.exe
-sha512: 1JvoWrv7CTt+NYIwqlCz5UQbAEjjgRa7f8USc7G+zEOJs0EmT7maMrl2bbvlcBP0bkNR4ksgwP3/il8fbIu3gw==
-releaseDate: '2026-12-31T12:54:54.941Z'
+  - url: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.27.0/E-Connect-Setup-1.27.0.exe
+    sha512: hMI6QKPfR3xLqfYCxUx5wYUnV6XsdNgoERifrUm3GarCxfYIJevTa9erwZ4w6Zs9tgLU6qDoloGdmCZUY8wnIA==
+    size: 115209736
+path: https://github.com/NovaFemme/e-connect-updates/releases/download/v1.27.0/E-Connect-Setup-1.27.0.exe
+sha512: hMI6QKPfR3xLqfYCxUx5wYUnV6XsdNgoERifrUm3GarCxfYIJevTa9erwZ4w6Zs9tgLU6qDoloGdmCZUY8wnIA==
+releaseDate: '2027-01-01T19:37:25.237Z'

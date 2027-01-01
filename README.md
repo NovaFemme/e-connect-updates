@@ -151,11 +151,12 @@ Choose one of five themes, each for day and night, or make your own with your co
 - Four wire styles, and Auto-format to tidy the layout
 - Icons beside a new wire that add a matching input, output or terminal
 - SPICE models from manufacturers for diodes and transistors (common model types)
+- A preview of any component, which shows what it is made of, such as the gates and transistors inside
 
 **Run and measure**
 - Real time, slow motion or one step at a time
 - Sliders beside components to change values while the circuit runs
-- Values you change by dragging the number, with a list for the unit
+- Values you change by dragging the number, as calm or as sensitive as you like, with a list for the unit
 - Oscilloscope, logic analyser and meters
 - Frequency response with Bode plots
 - Sound from buzzers and loudspeakers
