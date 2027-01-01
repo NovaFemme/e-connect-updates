@@ -151,7 +151,7 @@ Choose one of five themes, each for day and night, or make your own with your co
 - Four wire styles, and Auto-format to tidy the layout
 - Icons beside a new wire that add a matching input, output or terminal
 - SPICE models from manufacturers for diodes and transistors (common model types)
-- A preview of any component, which shows what it is made of, such as the gates and transistors inside
+- A preview of each component, with a picture of the gates, transistors or other parts inside it, if it has any
 
 **Run and measure**
 - Real time, slow motion or one step at a time
